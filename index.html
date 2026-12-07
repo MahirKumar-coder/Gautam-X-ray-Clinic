@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gautam X-ray Clinic — Digital X-Ray & Diagnostic Imaging | Boring Road, Patna</title>
-  <meta name="description" content="High-definition low-radiation Digital X-Ray & diagnostic imaging center at Shop No. 2, Krishna Apartment, Boring Road, Anandpuri, Patna. Same-day film & WhatsApp digital reports." />
+  <meta name="description" content="Gautam X-ray Clinic digital radiography and diagnostic imaging website preview. Visit the clinic at Boring Road, Anandpuri, Patna." />
 
   <!-- Google Fonts: Instrument Serif + Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,7 +18,7 @@
       theme: {
         extend: {
           fontFamily: {
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            serif: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
             sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
           },
@@ -65,9 +65,101 @@
         border: none !important;
       }
     }
+
+    /* EDITORIAL CLINICAL SYSTEM — Swiss grid, hard edges, no floating cards */
+    :root{--canvas:#0C0D10;--paper:#F6F7F9;--line-dark:rgba(255,255,255,.12);--line-light:#E2E5EC;--lime:#C8F902;--cobalt:#0066FF;--type:#111318}
+    html{scroll-behavior:smooth}
+    body{background:var(--paper);color:var(--type);font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+    h1,h2,h3,.font-serif{font-family:'Space Grotesk',sans-serif!important;letter-spacing:-.04em!important;font-weight:650!important}
+    .font-mono{font-family:'JetBrains Mono',monospace!important;letter-spacing:.055em}
+    a,button,select,input{border-radius:0!important}
+    .rounded,.rounded-md,.rounded-lg,.rounded-xl,.rounded-2xl{border-radius:0!important}
+    .shadow,.shadow-sm,.shadow-md,.shadow-lg{box-shadow:none!important}
+    header{background:#0C0D10!important;color:white;border-color:var(--line-dark)!important}
+    header a,header nav{color:white!important}
+    header nav a:hover{color:var(--lime)!important}
+    header .bg-slateSurface{background:transparent!important;border-color:var(--line-dark)!important}
+    header .border-hairline{border-color:var(--line-dark)!important}
+    header .text-ink,header .text-slate-500{color:#fff!important}
+    header .text-tealMed{color:var(--lime)!important}
+    header a[href="#booking-card"]{background:var(--lime)!important;color:#0C0D10!important;font-weight:700}
+    header a[href="#booking-card"]:hover{background:#fff!important}
+    header .font-serif{font-size:23px!important}
+    /* Dark editorial hero */
+    header + section{background:var(--canvas)!important;color:#fff!important;border-color:var(--line-dark)!important;position:relative;overflow:hidden}
+    header + section .text-ink{color:#fff!important}
+    header + section .text-slate-600,header + section .text-slate-700{color:#B5BAC4!important}
+    header + section .border-hairline{border-color:var(--line-dark)!important}
+    header + section .bg-slateSurface{background:#14161B!important}
+    header + section h1{font-size:clamp(2.8rem,6.1vw,5.65rem)!important;line-height:.99!important;max-width:900px}
+    header + section .font-mono{color:#C8CDD6}
+    header + section .text-tealMed{color:var(--lime)!important}
+    header + section .bg-ink{background:var(--lime)!important;color:#0C0D10!important}
+    header + section .bg-ink:hover{background:#fff!important}
+    header + section button.border-ink{border-color:#fff!important;color:#fff!important;background:transparent!important}
+    header + section button.border-ink:hover{background:#fff!important;color:#0C0D10!important}
+    header + section #booking-card{background:var(--paper)!important;color:#111318!important;border:1px solid #fff!important}
+    header + section #booking-card h2,header + section #booking-card .text-ink{color:#111318!important}
+    header + section #booking-card .text-slate-700{color:#505663!important}
+    header + section #booking-card .text-tealMed{color:#0066FF!important}
+    header + section #booking-card .font-mono{color:inherit}
+    header + section #booking-card .bg-tealMed{background:var(--lime)!important;color:#0C0D10!important}
+    header + section #booking-card .bg-tealMed:hover{background:#b5e600!important}
+    header + section #booking-card .border-hairline{border-color:var(--line-light)!important}
+    header + section #booking-card .bg-white{background:#fff!important}
+    /* Trust proof strip: dark, precise and border-led */
+    header + section .grid.grid-cols-1.sm\:grid-cols-3{background:#111318!important;border-color:var(--line-dark)!important}
+    header + section .grid.grid-cols-1.sm\:grid-cols-3>div{border-color:var(--line-dark)!important}
+    header + section .grid.grid-cols-1.sm\:grid-cols-3 .text-ink{color:#fff!important}
+    header + section .grid.grid-cols-1.sm\:grid-cols-3 .text-slate-600{color:#AEB4BF!important}
+    header + section .grid.grid-cols-1.sm\:grid-cols-3 .text-tealMed{color:var(--lime)!important}
+    /* Section rhythm */
+    #services{background:#fff!important;border-color:var(--line-light)!important}
+    #report-portal,#patient-prep{background:var(--paper)!important;border-color:var(--line-light)!important}
+    #services .text-tealMed,#report-portal .text-tealMed,#patient-prep .text-tealMed{color:var(--cobalt)!important}
+    #report-portal .bg-slateSurface,#patient-prep .bg-white{background:#fff!important}
+    #report-portal .border-hairline,#patient-prep .border-hairline,#services .border-hairline{border-color:var(--line-light)!important}
+    #services-grid{display:block!important;border:0!important;background:transparent!important;border-top:1px solid var(--line-light)!important}
+    .procedure-row{border-bottom:1px solid var(--line-light);background:transparent;transition:background .2s}
+    .procedure-row:hover{background:#F0F2F5}
+    .procedure-toggle{width:100%;display:grid;grid-template-columns:70px minmax(0,1fr) auto 24px;gap:18px;align-items:center;text-align:left;padding:22px 8px;cursor:pointer}
+    .procedure-code{font:11px 'JetBrains Mono',monospace;color:#0066FF;letter-spacing:.08em}
+    .procedure-name{font:600 clamp(17px,2vw,23px) 'Space Grotesk',sans-serif;letter-spacing:-.035em;color:#111318}
+    .procedure-meta{font:10px 'JetBrains Mono',monospace;letter-spacing:.06em;color:#69707C;text-transform:uppercase}
+    .procedure-details{display:none;padding:0 50px 22px 96px;max-width:850px;color:#59606B;font-size:13px;line-height:1.7}
+    .procedure-row.is-open .procedure-details{display:block}
+    .procedure-row.is-open .procedure-toggle .procedure-chevron{transform:rotate(45deg)}
+    .procedure-chevron{font-size:23px;transition:transform .2s;color:#0066FF}
+    .filter-btn{border-radius:0!important;letter-spacing:.07em;font-size:10px!important}
+    .filter-btn.active{background:#0C0D10!important;color:var(--lime)!important;border-color:#0C0D10!important}
+    #report-portal .bg-ink,#report-portal button.bg-ink{background:#0C0D10!important;color:#fff!important}
+    #report-portal button.bg-ink:hover{background:var(--cobalt)!important}
+    #report-portal #printable-report-sheet{border:1px solid #C9CED8!important;background:#fff!important}
+    #report-portal .text-amberUrgent{color:#0066FF!important}
+    #patient-prep{background:#fff!important}
+    #location{background:#0C0D10!important;border-top:1px solid var(--line-dark)}
+    #location .text-tealMed{color:var(--lime)!important}
+    /* stepper */
+    .booking-steps{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line-light);margin:18px 0 20px}
+    .booking-step{padding:0 8px 12px 0;font:10px 'JetBrains Mono',monospace;color:#8A909B;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid transparent}
+    .booking-step b{display:block;font-size:15px;margin-bottom:5px;color:#A0A6B1;font-weight:500}
+    .booking-step.active{border-color:#0C0D10;color:#111318}.booking-step.active b{color:#0066FF}
+    .booking-step.done{color:#3D4756;border-color:#C8F902}
+    @media(max-width:640px){.procedure-toggle{grid-template-columns:42px minmax(0,1fr) 20px;gap:10px;padding:18px 2px}.procedure-meta{display:none}.procedure-details{padding:0 20px 18px 54px}.booking-step{font-size:9px}}
+    @media print{body{background:#fff!important}}
+
   </style>
 </head>
 <body class="antialiased selection:bg-tealMed selection:text-white">
+
+  <!-- CLIENT MEETING PROTOTYPE NOTICE -->
+  <div class="bg-amber-50 border-b border-amber-200 text-amber-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center font-mono text-[10px] sm:text-[11px] uppercase tracking-wider">
+      <span class="inline-flex items-center gap-1.5 font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Client Preview</span>
+      <span class="hidden sm:inline text-amber-500">•</span>
+      <span>Demo experience only · No live booking or patient-record connection</span>
+    </div>
+  </div>
 
   <!-- TOP UTILITY BAR -->
   <div class="bg-ink text-white border-b border-ink text-xs">
@@ -145,16 +237,16 @@
           <div class="inline-flex items-center gap-2.5 border border-hairline bg-slateSurface px-3 py-1.5 rounded">
             <span class="w-2 h-2 rounded-full bg-amberUrgent"></span>
             <span class="font-mono text-[11px] uppercase tracking-wider text-ink">
-              Same-Day Film &amp; WhatsApp Digital Reports • Walk-Ins Welcome
+              DIGITAL RADIOGRAPHY • WALK-IN ENQUIRIES
             </span>
           </div>
 
           <h1 class="font-serif text-4xl sm:text-5xl lg:text-[56px] text-ink leading-[1.06] tracking-tight">
-            High-Definition Digital X-Ray &amp; Diagnostic Imaging on Boring Road, Patna.
+            High-Definition Digital X-Ray on Boring Road, Patna.
           </h1>
 
           <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-            Located at <strong class="font-semibold text-ink">Shop No. 2, Krishna Apartment, Anandpuri</strong>, Gautam X-ray Clinic delivers low-radiation Digital Radiography (DR) imaging with rapid 20–30 minute reporting for orthopedic, chest, spine, dental, and physician-referred scans.
+            Located at <strong class="font-semibold text-ink">Shop No. 2, Krishna Apartment, Anandpuri</strong>, Gautam X-ray Clinic is presented here as a digital radiography and diagnostic imaging center. The clinic should confirm its services, reporting timelines, and operating details before this preview goes live.
           </p>
 
           <!-- Primary CTA Buttons -->
@@ -174,17 +266,17 @@
             <div class="p-4">
               <span class="font-mono text-[11px] text-tealMed uppercase tracking-wider block">01 / RADIATION SAFETY</span>
               <p class="font-semibold text-sm text-ink mt-1">Low-Dose Digital DR</p>
-              <p class="text-xs text-slate-600 mt-0.5">Up to 70% lower exposure than conventional film X-rays.</p>
+              <p class="text-xs text-slate-600 mt-0.5">Imaging protocol and dose depend on the examination and equipment.</p>
             </div>
             <div class="p-4">
               <span class="font-mono text-[11px] text-tealMed uppercase tracking-wider block">02 / TURNAROUND</span>
-              <p class="font-semibold text-sm text-ink mt-1">20–30 Min Reports</p>
-              <p class="text-xs text-slate-600 mt-0.5">High-contrast dry film + instant WhatsApp PDF copy.</p>
+              <p class="font-semibold text-sm text-ink mt-1">Report Timelines</p>
+              <p class="text-xs text-slate-600 mt-0.5">Report and film delivery timelines to be confirmed by the clinic.</p>
             </div>
             <div class="p-4">
               <span class="font-mono text-[11px] text-tealMed uppercase tracking-wider block">03 / ACCESSIBILITY</span>
               <p class="font-semibold text-sm text-ink mt-1">Ground-Level Shop No. 2</p>
-              <p class="text-xs text-slate-600 mt-0.5">Easy wheelchair &amp; fracture patient access on Boring Rd.</p>
+              <p class="text-xs text-slate-600 mt-0.5">Ground-level location details to be verified by the clinic.</p>
             </div>
           </div>
 
@@ -216,7 +308,7 @@
         <div id="booking-card" class="lg:col-span-5 border border-ink rounded bg-slateSurface p-6 sm:p-7">
           <div class="flex items-start justify-between gap-2 pb-4 border-b border-hairline">
             <div>
-              <span class="font-mono text-[11px] uppercase tracking-widest text-tealMed">Priority Desk Token</span>
+              <span class="font-mono text-[11px] uppercase tracking-widest text-tealMed">Interactive Prototype</span>
               <h2 class="font-serif text-3xl text-ink mt-0.5">Quick Scan Slot &amp; Fee Estimator</h2>
             </div>
             <span class="font-mono text-[11px] px-2 py-1 rounded border border-hairline bg-white text-ink">
@@ -225,6 +317,12 @@
           </div>
 
           <form id="slot-booking-form" class="mt-5 space-y-4">
+            <div class="booking-steps" aria-label="Booking steps">
+              <div class="booking-step active" data-step="1"><b>01 //</b> Scan</div>
+              <div class="booking-step" data-step="2"><b>02 //</b> Time</div>
+              <div class="booking-step" data-step="3"><b>03 //</b> Details</div>
+            </div>
+            <div data-wizard-panel="1">
             <!-- Scan Selection -->
             <div>
               <label for="scan-select" class="block font-mono text-[11px] uppercase tracking-wider text-slate-700 mb-1.5">
@@ -246,12 +344,16 @@
                   <p id="live-prep-note" class="text-xs text-slate-700 mt-0.5">No fasting required. Remove necklace/metallic chains.</p>
                 </div>
                 <div class="text-right shrink-0">
-                  <span class="font-mono text-[10px] uppercase text-slate-500 block">Indicative Fee</span>
+                  <span class="font-mono text-[10px] uppercase text-slate-500 block">Indicative Demo Fee</span>
                   <span id="live-fee-estimate" class="font-mono text-sm font-semibold text-tealMed">₹350 – ₹500</span>
                 </div>
               </div>
             </div>
 
+            <div class="pt-2 flex justify-end"><button type="button" onclick="goBookingStep(2)" class="bg-ink text-white px-5 py-3 font-mono text-[10px] uppercase tracking-wider">Continue to time ↗</button></div>
+            </div>
+
+            <div data-wizard-panel="2" hidden>
             <!-- Date & Time Window -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
@@ -263,7 +365,7 @@
 
               <div>
                 <label for="scan-slot" class="block font-mono text-[11px] uppercase tracking-wider text-slate-700 mb-1.5">
-                  03 / Time Window
+                  02 / Time Window
                 </label>
                 <select id="scan-slot" class="w-full rounded border border-hairline bg-white px-3 py-2 font-mono text-xs text-ink focus:border-ink focus:outline-none">
                   <option value="Morning (9:00 AM – 1:00 PM)">Morning (9:00 AM – 1:00 PM)</option>
@@ -273,33 +375,33 @@
               </div>
             </div>
 
-            <!-- Patient Name & Mobile -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label for="patient-name" class="block font-mono text-[11px] uppercase tracking-wider text-slate-700 mb-1.5">
-                  04 / Patient Name
-                </label>
-                <input type="text" id="patient-name" required placeholder="e.g. Rajesh Verma" class="w-full rounded border border-hairline bg-white px-3 py-2 text-sm text-ink placeholder:text-slate-400 focus:border-ink focus:outline-none" />
-              </div>
-
-              <div>
-                <label for="patient-phone" class="block font-mono text-[11px] uppercase tracking-wider text-slate-700 mb-1.5">
-                  05 / Mobile (WhatsApp)
-                </label>
-                <input type="tel" id="patient-phone" required placeholder="e.g. 98350XXXXX" pattern="[0-9+\s-]{10,15}" class="w-full rounded border border-hairline bg-white px-3 py-2 font-mono text-xs text-ink placeholder:text-slate-400 focus:border-ink focus:outline-none" />
-              </div>
+            <div class="pt-2 flex items-center justify-between gap-2"><button type="button" onclick="goBookingStep(1)" class="border border-hairline px-4 py-3 font-mono text-[10px] uppercase">← Back</button><button type="button" onclick="goBookingStep(3)" class="bg-ink text-white px-5 py-3 font-mono text-[10px] uppercase tracking-wider">Continue to details ↗</button></div>
             </div>
 
-            <button type="submit" class="w-full rounded bg-tealMed hover:bg-tealDark text-white font-mono text-xs uppercase tracking-wider font-medium py-3.5 px-4 transition-colors cursor-pointer">
-              Generate Priority Token &amp; Book Slot
-            </button>
+            <div data-wizard-panel="3" hidden>
+            <div class="border-t border-hairline pt-4 space-y-3">
+              <div class="font-mono text-[10px] uppercase tracking-widest text-slate-500">03 // Patient Details · Optional Preview Fields</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div><label for="demo-patient-name" class="block font-mono text-[10px] uppercase text-slate-600 mb-1">Patient name</label><input id="demo-patient-name" type="text" autocomplete="off" placeholder="Name (optional)" class="w-full border border-hairline bg-white px-3 py-2.5 text-sm text-ink"></div>
+                <div><label for="demo-patient-phone" class="block font-mono text-[10px] uppercase text-slate-600 mb-1">Contact number</label><input id="demo-patient-phone" type="tel" autocomplete="off" placeholder="Phone (optional)" class="w-full border border-hairline bg-white px-3 py-2.5 text-sm text-ink"></div>
+              </div>
+              <p class="text-[10px] text-slate-500">Preview only: these fields stay in this page and are not saved or included in WhatsApp.</p>
+            </div>
+
+            <!-- Demo-only privacy note -->
+            <div class="rounded border border-amber-200 bg-amber-50 px-3 py-3 text-xs leading-relaxed text-amber-950">
+              <strong>Prototype privacy:</strong> Optional name and phone fields are for visual preview only. They are not stored or sent. Submitting creates a sample inquiry only; the clinic must confirm availability directly.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2"><button type="button" onclick="goBookingStep(2)" class="border border-hairline px-4 py-3 font-mono text-[10px] uppercase">← Back</button><button type="submit" class="flex-1 bg-tealMed hover:bg-tealDark text-white font-mono text-xs uppercase tracking-wider font-semibold py-3.5 px-4 transition-colors cursor-pointer">Generate Preview Token ↗</button></div>
+            </div>
           </form>
 
-          <!-- Instant Booking Confirmation Slip (Hidden until submitted) -->
+          <!-- Demo inquiry slip (shown after local-only submission) -->
           <div id="booking-slip" class="hidden mt-5 rounded border border-ink bg-white p-4 space-y-3">
             <div class="flex items-center justify-between border-b border-hairline pb-2.5">
               <div>
-                <span class="font-mono text-[10px] uppercase tracking-widest text-tealMed block">SLOT RESERVED • BORING ROAD</span>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-tealMed block">DEMO REQUEST • NOT A CONFIRMED BOOKING</span>
                 <p id="slip-token" class="font-mono text-base font-bold text-ink">TOKEN #GXC-842</p>
               </div>
               <button type="button" onclick="resetBookingForm()" class="font-mono text-[11px] text-slate-500 hover:text-ink underline cursor-pointer">
@@ -308,7 +410,6 @@
             </div>
 
             <div class="text-xs text-slate-700 space-y-1 font-mono">
-              <p><span class="text-slate-400">PATIENT:</span> <span id="slip-patient" class="text-ink font-semibold"></span></p>
               <p><span class="text-slate-400">SCAN:</span> <span id="slip-scan" class="text-ink"></span></p>
               <p><span class="text-slate-400">WINDOW:</span> <span id="slip-datetime" class="text-ink"></span></p>
               <p><span class="text-slate-400">EST. FEE:</span> <span id="slip-fee" class="text-tealMed font-semibold"></span></p>
@@ -337,8 +438,9 @@
           <span class="font-mono text-xs uppercase tracking-widest text-tealMed">Radiology &amp; Imaging Directory</span>
           <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-1">Diagnostic X-Ray Procedures</h2>
           <p class="text-sm text-slate-600 mt-2 max-w-2xl">
-            All examinations are performed on calibrated high-frequency Digital X-Ray equipment with anatomical collimation and lead apron shielding.
+            Explore the procedure categories in this concept. The clinic must verify its actual equipment, services, and preparation guidance before publication.
           </p>
+          <p class="mt-2 max-w-2xl text-xs text-amber-800">Indicative fees are placeholders for this client preview and must be confirmed by the clinic.</p>
         </div>
 
         <!-- Category Filter Tabs -->
@@ -374,11 +476,14 @@
         <div class="lg:col-span-5 space-y-5">
           <span class="font-mono text-xs uppercase tracking-widest text-amberUrgent">Patient Self-Service Demo</span>
           <h2 class="font-serif text-3xl sm:text-4xl text-ink leading-tight">
-            Online Digital X-Ray Report &amp; Film Access
+            Digital Report Portal
           </h2>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Patients no longer need to make a second trip to Boring Road just to collect reports. Enter the <strong>Patient ID</strong> printed on your clinic receipt to view, verify, or print your digital radiology summary.
+            This preview demonstrates how a future patient portal could work. The sample records below are fictional interface examples only; no real patient records are connected.
           </p>
+          <div class="rounded border border-amber-200 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-950">
+            <strong>Demo data only:</strong> Do not use these sample IDs for clinical decisions. A production portal needs secure authentication, verified records, and clinic-approved access controls.
+          </div>
 
           <div class="border border-hairline rounded bg-slateSurface p-5 space-y-4">
             <div>
@@ -421,10 +526,11 @@
                 <p class="font-mono text-[11px] text-slate-600">
                   Helpline: +91 62025 49771 • Digital Radiography Unit
                 </p>
+                <p class="mt-2 font-mono text-[10px] font-semibold tracking-widest text-amber-800">ILLUSTRATIVE DEMO — NOT A MEDICAL RECORD</p>
               </div>
               <div class="text-right font-mono text-[11px]">
-                <span class="inline-block px-2 py-0.5 rounded bg-emerald-50 border border-emerald-700 text-emerald-900 font-semibold">
-                  VERIFIED DIGITAL REPORT
+                <span class="inline-block px-2 py-0.5 rounded bg-amber-50 border border-amber-600 text-amber-900 font-semibold">
+                  SAMPLE REPORT • NOT VALID
                 </span>
                 <p id="rep-study-id" class="mt-1.5 text-ink font-semibold">STUDY ID: GXC-2026-104</p>
                 <p id="rep-date" class="text-slate-500">DATE: 07 DEC 2026</p>
@@ -435,15 +541,15 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 py-4 border-b border-hairline font-mono text-xs">
               <div>
                 <span class="text-[10px] text-slate-400 block">PATIENT NAME</span>
-                <span id="rep-name" class="font-semibold text-ink">AMITABH SINHA</span>
+                <span id="rep-name" class="font-semibold text-ink">SAMPLE PATIENT A</span>
               </div>
               <div>
                 <span class="text-[10px] text-slate-400 block">AGE / SEX</span>
-                <span id="rep-age-sex" class="font-semibold text-ink">42 Y / MALE</span>
+                <span id="rep-age-sex" class="font-semibold text-ink">SAMPLE DATA</span>
               </div>
               <div>
                 <span class="text-[10px] text-slate-400 block">REFERRED BY</span>
-                <span id="rep-ref" class="font-semibold text-ink">DR. R. K. SHARMA</span>
+                <span id="rep-ref" class="font-semibold text-ink">SAMPLE REFERRER</span>
               </div>
               <div>
                 <span class="text-[10px] text-slate-400 block">MODALITY</span>
@@ -599,6 +705,9 @@
         </div>
       </div>
 
+      <div class="mb-5 rounded border border-white/20 bg-white/5 px-4 py-3 text-xs leading-relaxed text-slate-300">
+        <strong class="text-white">Client preview:</strong> Clinic details, pricing, opening hours, service availability, and all clinical copy require approval before public launch.
+      </div>
       <div class="pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] text-slate-400">
         <p>© 2026 Gautam X-ray Clinic, Boring Road, Patna. All rights reserved.</p>
         <p>DIGITAL RADIOGRAPHY • WALK-IN &amp; REFERRED DIAGNOSTICS</p>
@@ -608,7 +717,7 @@
 
   <!-- VANILLA JS INTERACTIVITY -->
   <script>
-    // 1. Diagnostic Services Catalog Data
+    // 1. Procedure Directory Data
     const DIAGNOSTIC_SERVICES = [
       {
         code: "DR-01",
@@ -689,9 +798,9 @@
       "GXC-2026-104": {
         studyId: "GXC-2026-104",
         date: "07 DEC 2026",
-        name: "AMITABH SINHA",
-        ageSex: "42 Y / MALE",
-        ref: "DR. R. K. SHARMA",
+        name: "SAMPLE PATIENT A",
+        ageSex: "SAMPLE DATA",
+        ref: "SAMPLE REFERRER",
         modality: "DR CHEST PA",
         examTitle: "EXAMINATION: DIGITAL X-RAY CHEST (PA VIEW)",
         findings: [
@@ -705,9 +814,9 @@
       "GXC-2026-119": {
         studyId: "GXC-2026-119",
         date: "06 DEC 2026",
-        name: "SUNITA DEVI",
-        ageSex: "54 Y / FEMALE",
-        ref: "DR. P. K. VERMA (ORTHO)",
+        name: "SAMPLE PATIENT B",
+        ageSex: "SAMPLE DATA",
+        ref: "SAMPLE REFERRER",
         modality: "DR LUMBAR SPINE",
         examTitle: "EXAMINATION: DIGITAL X-RAY LUMBOSACRAL SPINE (AP & LATERAL)",
         findings: [
@@ -724,7 +833,9 @@
     document.addEventListener("DOMContentLoaded", () => {
       const dateInput = document.getElementById("scan-date");
       if (dateInput) {
-        const today = new Date().toISOString().split("T")[0];
+        const now = new Date();
+        const offset = now.getTimezoneOffset();
+        const today = new Date(now.getTime() - offset * 60000).toISOString().split("T")[0];
         dateInput.value = today;
         dateInput.min = today;
       }
@@ -764,42 +875,34 @@
     function renderServicesCatalog(filter) {
       const grid = document.getElementById("services-grid");
       if (!grid) return;
-
-      const filtered = filter === "all"
-        ? DIAGNOSTIC_SERVICES
-        : DIAGNOSTIC_SERVICES.filter(s => s.category === filter);
-
-      grid.innerHTML = filtered.map(service => `
-        <article class="hairline-cell p-6 flex flex-col justify-between bg-white hover:bg-slateSurface/60 transition-colors">
-          <div>
-            <div class="flex items-center justify-between gap-2 font-mono text-[11px]">
-              <span class="text-tealMed font-semibold">${service.code}</span>
-              <span class="px-2 py-0.5 rounded bg-slateSurface border border-hairline text-slate-700">
-                REPORT: ${service.turnaround}
-              </span>
-            </div>
-
-            <h3 class="font-serif text-2xl text-ink mt-3 leading-snug">${service.name}</h3>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">${service.desc}</p>
-
-            <div class="mt-4 pt-3 border-t border-hairline">
-              <span class="font-mono text-[10px] uppercase text-slate-400 block">Preparation</span>
-              <p class="text-[11px] text-slate-700 mt-0.5">${service.prep}</p>
+      const filtered = filter === "all" ? DIAGNOSTIC_SERVICES : DIAGNOSTIC_SERVICES.filter(s => s.category === filter);
+      grid.innerHTML = filtered.map((service, index) => `
+        <article class="procedure-row" data-procedure="${service.code}">
+          <button class="procedure-toggle" type="button" aria-expanded="false" onclick="toggleProcedure(this)">
+            <span class="procedure-code">${service.code}</span>
+            <span class="procedure-name">${service.name}</span>
+            <span class="procedure-meta">${service.fee} · ${service.turnaround}</span>
+            <span class="procedure-chevron" aria-hidden="true">＋</span>
+          </button>
+          <div class="procedure-details">
+            <p>${service.desc}</p>
+            <p class="mt-2"><strong class="text-slate-900">PREPARATION //</strong> ${service.prep}</p>
+            <div class="mt-4 flex items-center justify-between gap-3 flex-wrap">
+              <span class="procedure-meta">Indicative demo fee: ${service.fee}</span>
+              <button type="button" onclick="selectScanForBooking('${service.name.replace(/'/g, "\'")}')" class="border border-slate-900 px-4 py-2 font-mono text-[10px] uppercase tracking-wider hover:bg-slate-900 hover:text-white">Select procedure ↗</button>
             </div>
           </div>
-
-          <div class="mt-5 pt-4 border-t border-hairline flex items-center justify-between gap-2">
-            <div>
-              <span class="font-mono text-[10px] uppercase text-slate-400 block">Indicative Fee</span>
-              <span class="font-mono text-sm font-semibold text-ink">${service.fee}</span>
-            </div>
-            <button type="button" onclick="selectScanForBooking('${service.name.replace(/'/g, "\\'")}')" class="px-3 py-2 rounded border border-ink bg-white hover:bg-ink hover:text-white font-mono text-[11px] uppercase tracking-wider transition-colors cursor-pointer">
-              Book Scan
-            </button>
-          </div>
-        </article>
-      `).join("");
+        </article>`).join("");
     }
+
+    function toggleProcedure(button) {
+      const row = button.closest('.procedure-row');
+      const open = row.classList.toggle('is-open');
+      button.setAttribute('aria-expanded', String(open));
+    }
+
+    // Start on scan selection.
+    goBookingStep(1);
 
     // Catalog Filter Buttons
     document.getElementById("catalog-filters")?.addEventListener("click", (e) => {
@@ -837,7 +940,21 @@
       }
       syncEstimatorWithSelect();
       document.getElementById("booking-card")?.scrollIntoView({ behavior: "smooth" });
-      document.getElementById("patient-name")?.focus();
+      document.getElementById("scan-date")?.focus();
+    }
+
+    // Three-step estimator navigation. This is a local preview only.
+    function goBookingStep(step) {
+      if (step === 2) syncEstimatorWithSelect();
+      if (step === 3) {
+        const date = document.getElementById("scan-date");
+        if (!date.value) { date.reportValidity(); return; }
+      }
+      document.querySelectorAll("[data-wizard-panel]").forEach(panel => { panel.hidden = panel.dataset.wizardPanel !== String(step); });
+      document.querySelectorAll(".booking-step").forEach((item, index) => {
+        item.classList.toggle("active", index + 1 === step);
+        item.classList.toggle("done", index + 1 < step);
+      });
     }
 
     // Handle Priority Slot Booking Submission
@@ -849,29 +966,25 @@
       const fee = selectedOption.dataset.price;
       const dateVal = document.getElementById("scan-date").value;
       const slot = document.getElementById("scan-slot").value;
-      const patient = document.getElementById("patient-name").value.trim();
-      const phone = document.getElementById("patient-phone").value.trim();
-
-      const tokenNum = "GXC-" + Math.floor(100 + Math.random() * 900);
+      const tokenNum = "GXC-842";
 
       document.getElementById("slip-token").textContent = `TOKEN #${tokenNum}`;
-      document.getElementById("slip-patient").textContent = `${patient} (${phone})`;
       document.getElementById("slip-scan").textContent = scan;
       document.getElementById("slip-datetime").textContent = `${dateVal} • ${slot}`;
       document.getElementById("slip-fee").textContent = fee;
 
-      latestSlipText = `Hello Gautam X-ray Clinic (Boring Rd, Patna),\nI have generated a priority scan token:\n• Token: #${tokenNum}\n• Patient: ${patient} (${phone})\n• Scan: ${scan}\n• Date & Slot: ${dateVal} (${slot})\nPlease confirm availability.`;
+      latestSlipText = `Hello Gautam X-ray Clinic, I would like to enquire about ${scan} on ${dateVal} during ${slot}. Please confirm availability, preparation instructions, and the current fee. This is an inquiry only, not a confirmed appointment.`;
 
       const waUrl = `https://wa.me/916202549771?text=${encodeURIComponent(latestSlipText)}`;
       document.getElementById("slip-whatsapp-link").href = waUrl;
 
       document.getElementById("booking-slip").classList.remove("hidden");
+      document.querySelectorAll(".booking-step").forEach(step => { step.classList.remove("active"); step.classList.add("done"); });
     });
 
     function resetBookingForm() {
       document.getElementById("booking-slip").classList.add("hidden");
-      document.getElementById("patient-name").value = "";
-      document.getElementById("patient-phone").value = "";
+      document.querySelectorAll(".booking-step").forEach((step, i) => { step.classList.toggle("active", i === 0); step.classList.remove("done"); });
     }
 
     function copyTokenDetails(btn) {
@@ -901,7 +1014,7 @@
       const query = (input?.value || "").trim().toUpperCase();
 
       if (!query || !SAMPLE_REPORTS[query]) {
-        errEl.textContent = "Study ID not found in demo archive. Try GXC-2026-104 or GXC-2026-119.";
+        errEl.textContent = "Sample ID not found. Try GXC-2026-104 or GXC-2026-119.";
         errEl.classList.remove("hidden");
         return;
       }
